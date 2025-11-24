@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="MagicWorksheets.js"></script>
+  <link href="MagicWorksheets.css" rel="stylesheet"/>
+  <title>Magic Worksheets</title>
+</head>
+
+<body>
+  <header>
+    <h2>Magic Worksheets</h2>
+    <span>
+      <h3>Generate Problems</h3>
+      <button class="btn-generate" mode="add">Addition</button>
+      <button class="btn-generate" mode="sub">Subtraction</button>
+      <button class="btn-generate" mode="mul">Multiplication</button>
+      <button class="btn-generate" mode="div">Division</button>
+      <br/><br/>
+      <label for="problem-count">Problems Qty:</label>
+      <input id="problem-count" type="number" value="63" min="9" max="144"/>
+      <button id="print-sheet" onclick="print();">Print</button>
+    </span>
+  </header>
+  <br/>
+
+  <div id="problems">
+
+  </div>
+</body>
+</html>

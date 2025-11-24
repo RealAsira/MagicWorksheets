@@ -1,0 +1,24 @@
+
+body {
+  width:8.5in;
+  height:11in;
+  margin:0.5in auto;
+}
+
+#problems {
+  display:flex; flex-wrap:wrap;
+  justify-content:space-between;
+  padding:10px;
+}
+
+.problem {
+  width: 50px;
+  margin-bottom:50px;
+  margin: 0px 15px 50px 15px;
+  
+  & .problem-num1, & .problem-num2 {
+    display:block;
+    width:100%;
+    text-align:right;
+  }
+}
